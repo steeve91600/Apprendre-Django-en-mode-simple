@@ -1,0 +1,13 @@
+{% load static %}
+
+<html>
+    <head><title>LATEXX</title>
+    <link rel="stylesheet" href="{% static 'listings/styles.css' %}" />
+    
+    </head>
+    <body>
+     <center>
+        {% block content %}{% endblock %}
+     </center>
+    </body>
+</html>
