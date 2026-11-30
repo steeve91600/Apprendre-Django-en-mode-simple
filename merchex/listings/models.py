@@ -22,3 +22,8 @@ class Band(models.Model):
 
     def __str__(self):
      return f'{self.name}  -  {self.biography}'
+
+class Listing(models.Model):
+
+   name = models.fields.CharField(max_length=200)
+   band = models.ForeignKey(Band, null=True, on_delete=models.SET_NULL)
