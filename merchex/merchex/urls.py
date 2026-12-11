@@ -25,4 +25,5 @@ path('about-us/', views.about),
 path('', views.index),
 path('seconde/', views.seconde),
 path('third/', views.third),
+path('tata/',views.afficher_dataframe)
 ]

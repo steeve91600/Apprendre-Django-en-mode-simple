@@ -37,3 +37,31 @@ def third(request):
     bands = Band.objects.all()
     return render(request, 'listings/third.html',{'bands':bands})
 
+
+
+import pandas as pd
+import plotly.express as px
+
+def afficher_dataframe(request):
+    df = pd.DataFrame({
+        "Nom": ["Alice", "Bob", "Charlie"],
+        "Age": [25, 30, 35]
+    })
+
+    fig = px.pie(
+        df,
+        names="Nom",
+        values="Age"
+    )
+    
+
+
+
+
+    graph_html = fig.to_html(full_html=True)
+
+    return render(
+        request,
+        "listings/tableau.html",
+        {"graph_html": graph_html}
+    )

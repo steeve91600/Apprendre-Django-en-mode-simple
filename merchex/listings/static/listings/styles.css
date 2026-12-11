@@ -1,2 +1,6 @@
-* { background: rgb(129, 174, 226) }
+ body {
+      margin: 0;
+      padding: 0;
+      background-color: darkgoldenrod;
+    }
 

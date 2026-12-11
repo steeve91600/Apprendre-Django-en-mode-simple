@@ -32,7 +32,7 @@ table, th, td {
 <table>
 
     {% for band in bands %}
-    <tr><td>{{ band.name }}</td></tr>
+    <tr><td>{{ band.name }}</td><td>{{ band.genre }}</td><td>{{ band.biography }}</td><td>{{ band.year_formed }}</td><td>{{ band.active }}</td><td>{{ band.official_homepage }}</td></tr>
     {% endfor %}
 
 </table>

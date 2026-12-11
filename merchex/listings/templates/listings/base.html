@@ -1,13 +1,63 @@
 {% load static %}
 
 <html>
-    <head><title>LATEXX</title>
+    <head><title>Django test</title>
     <link rel="stylesheet" href="{% static 'listings/styles.css' %}" />
-    
+        <style>
+footer 
+{
+background-color: crimson;
+
+
+height:200px;
+
+width: 100%;
+
+}
+.max{
+background: #fd0; width:100%; text-align:center; position: fixed;
+}
+
+.haut {
+  height:200px;
+  background-color: blueviolet;
+
+width: 1500px;
+
+ position: relative;
+ text-align:center;
+  padding: 50px;
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+ body {
+      margin: 0;
+      padding: 0;
+      background-color: darkgoldenrod;
+    }
+
+    table, th, td {
+  border: 1px solid rgb(9, 10, 10);
+  border-collapse: collapse;
+  padding: 10px;
+
+}
+
+        </style>
     </head>
-    <body>
+    <body><div class="haut">
+        
+        Django test is for you
+    <center>
+    <table><tr><td>One</td><td>Two</td><td>Tree</td></tr></table></center>
+    </div>
      <center>
         {% block content %}{% endblock %}
      </center>
+   <div class="haut">
+        Django test is for you</div>
     </body>
+
+    
 </html>
