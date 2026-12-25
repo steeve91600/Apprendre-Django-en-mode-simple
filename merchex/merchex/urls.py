@@ -25,5 +25,7 @@ path('about-us/', views.about),
 path('', views.index),
 path('seconde/', views.seconde),
 path('third/', views.third),
+path('band_list/', views.band_list),
+path('bands/<int:id>/', views.band_detail),
 path('tata/',views.afficher_dataframe)
 ]

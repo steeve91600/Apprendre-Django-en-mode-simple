@@ -37,6 +37,13 @@ def third(request):
     bands = Band.objects.all()
     return render(request, 'listings/third.html',{'bands':bands})
 
+def band_list(request):  # renommer la fonction de vue
+   bands = Band.objects.all()
+   return render(request,'listings/band_list.html', {'bands': bands})
+
+def band_detail(request, id):
+  band = Band.objects.get(id=id)  # nous insérons cette ligne pour obtenir le Band avec cet id
+  return render(request,'listings/band_detail.html',{'band': band}) 
 
 
 import pandas as pd
